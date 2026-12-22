@@ -29,7 +29,8 @@
     header { background: var(--paper); border-bottom: 1px solid var(--line); }
     .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 28px; min-height: 88px; padding-block: 18px; }
     .logo { display: inline-flex; align-items: center; flex-shrink: 0; }
-    .logo img { width: 196px; max-width: 100%; height: auto; display: block; }
+    /* Preserve the official SVG artboard; offset its transparent left inset (94.64 / 595.28). */
+    .logo img { width: 196px; max-width: 100%; height: auto; display: block; transform: translateX(-15.89840%); }
     nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: clamp(18px, 3vw, 40px); }
     nav a { font-size: 14px; line-height: 1.4; font-weight: 600; text-decoration: none; display: inline-flex; min-height: 44px; align-items: center; }
     nav a:hover { text-decoration: underline; }
@@ -132,7 +133,6 @@
       <dl>
         <div class="profile-row"><dt>屋号</dt><dd>AkisunCreate</dd></div>
         <div class="profile-row"><dt>代表</dt><dd>西村 陽乃</dd></div>
-        <div class="profile-row"><dt>事業形態</dt><dd>個人事業</dd></div>
       </dl>
     </section>
     <section id="contact" class="section section-heading" aria-labelledby="contact-title">
